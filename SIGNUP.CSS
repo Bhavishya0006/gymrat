@@ -1,0 +1,56 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-image: url("/gym2.jpg");
+    background-size: cover;
+    color: white;
+}
+h1 {
+   font-size: 50px;
+   position: fixed;
+   top: 5%;
+   left: 5%;
+}
+form{
+    
+    height: 620px;
+    width: 425px;
+   padding: 40px 20px 0px 50px;
+    border: 1px solid rgba(255, 255, 255, 0.61);
+    background-color: rgba(161, 153, 153, 0.522);
+
+}
+button {
+    height: 30px;
+    width: 60px;
+    margin-top: 20px;
+     margin-left: 170px;
+     border-radius: 10px;
+    background-color: rgb(19, 19, 225);
+}
+#sign{
+    color: white;
+}
+a {
+    text-decoration: none ;
+
+}
+input{
+    height: 40px;
+    width: 400px;
+    background-color: rgba(185, 178, 178, 0.645);
+    color: rgb(6, 6, 6);
+    font-weight: bold;
+}
+.one {
+    height: 20px;
+    width: 70px;
+}
+div {
+    display: flex;
+    position: absolute;
+    top: 5%;
+    left: 35%;
+}

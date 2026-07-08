@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+body{
+    background-image: url("gym\ f.jpg");
+    background-size: cover;
+    animation: change 20s infinite ease-in-out;
+    color:white;
+}
+#navbar{
+    height: 130px ;
+    width: 100%;
+    background-color: rgb(75, 73, 73);
+    display: flex;  
+    justify-content: flex-end;
+    justify-content: space-evenly;
+    position: fixed;
+    align-items: end;
+}
+
+
+#navbar h1 {
+    font-size: 50px;
+    position:fixed;
+    top: 5%;
+    left: 5%;
+} 
+a {
+     text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+#head{
+    position: relative;
+    top: 250px;
+    }
+ #head h1{
+
+    font-size: 100px;
+
+}
+#head p{
+   position: relative;
+    top: 200px;
+    left: 10px;
+  font-size: 25px; 
+
+} 
+#head button {
+    height: 50px;
+    width: 100px;
+    background-color: red;
+    position: relative;
+    top: 230px;
+    left:180px;
+}
+@keyframes change {
+
+    0% {
+         background-image: url('gym\ f.jpg');
+    }
+   
+     20% {
+         background-image: url('chest\ bg.jpg');
+    }   
+     40% {
+         background-image: url('bicep\ tricep\ bg.jpg');
+    }   
+    60% {
+         background-image: url('shoulderbg.jpg');
+    }   
+     80% {
+         background-image: url('gym2.jpg');
+    }   
+    100% {
+         background-image: url('backbg.jpg');
+    }   
+    
+}
+
+
